@@ -119,14 +119,14 @@ When you need more control:
 npx @jagathratchagan.m/repoprompt --output context.md
 npx @jagathratchagan.m/repoprompt --max-tokens 80000
 npx @jagathratchagan.m/repoprompt --include "src/**/*.ts"
-npx @jagathratchagan.m/repoprompt --exclude "tests/**"
+npx @jagathratchagan.m/repoprompt --exclude "dist/**"
 ```
 
 ## Build Locally
 
 ```bash
 npm install
-npm test
+npm run lint
 npm run build
 npm run dev
 ```
@@ -147,9 +147,8 @@ Contributions are welcome.
 1. Fork the repository.
 2. Create a branch.
 3. Keep the change focused.
-4. Add or update tests.
-5. Run `npm test`.
-6. Open a pull request.
+4. Run `npm run lint` and `npm run build`.
+5. Open a pull request.
 
 ## License
 
