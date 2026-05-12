@@ -8,6 +8,7 @@
   },
   "files": [
     "dist",
+    "assets",
     "README.md",
     "LICENSE"
   ],
@@ -17,7 +18,8 @@
     "test": "vitest run",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "demo:gif": "node scripts/generate-demo-gif.mjs"
   },
   "keywords": [
     "ai",
@@ -40,10 +42,12 @@
     "@eslint/js": "^9.17.0",
     "@types/node": "^22.10.2",
     "eslint": "^9.17.0",
+    "gifenc": "^1.0.3",
     "prettier": "^3.4.2",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.2",
+    "gifenc": "^1.0.3",
     "vitest": "^4.1.6"
   },
   "engines": {

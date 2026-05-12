@@ -41,6 +41,8 @@ AI coding tools work better when they understand your repo.
 
 ## Demo
 
+![repoprompt terminal demo](assets/demo.gif)
+
 Terminal demo:
 
 ```text
