@@ -1,5 +1,5 @@
 {
-  "name": "repoprompt",
+  "name": "@jagathratchagan.m/repoprompt",
   "version": "0.1.0",
   "description": "Generate a clean AI-ready repo-context.md from any GitHub repository.",
   "type": "module",

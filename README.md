@@ -1,6 +1,6 @@
 # repoprompt
 
-[![npm version](https://img.shields.io/npm/v/repoprompt.svg)](https://www.npmjs.com/package/repoprompt)
+[![npm version](https://img.shields.io/npm/v/@jagathratchagan.m%2Frepoprompt.svg)](https://www.npmjs.com/package/@jagathratchagan.m%2Frepoprompt)
 [![CI](https://github.com/mjthedeveloper-07/repo-prompt/actions/workflows/ci.yml/badge.svg)](https://github.com/mjthedeveloper-07/repo-prompt/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178c6.svg)](https://www.typescriptlang.org/)
@@ -10,7 +10,7 @@ Turn any codebase into an AI-ready prompt for Claude, ChatGPT, Cursor, Codex, an
 ## Quick Start
 
 ```bash
-npx repoprompt
+npx @jagathratchagan.m/repoprompt
 ```
 
 That creates:
@@ -47,7 +47,7 @@ Terminal demo:
 
 ```text
 $ cd ~/code/random-open-source-repo
-$ npx repoprompt
+$ npx @jagathratchagan.m/repoprompt
 
 Created /Users/dev/code/random-open-source-repo/repo-context.md
 Included 42/57 files
@@ -110,16 +110,16 @@ See [SECURITY.md](SECURITY.md) for reporting security issues and safe-use guidel
 The tiny version is intentionally simple:
 
 ```bash
-npx repoprompt
+npx @jagathratchagan.m/repoprompt
 ```
 
 When you need more control:
 
 ```bash
-npx repoprompt --output context.md
-npx repoprompt --max-tokens 80000
-npx repoprompt --include "src/**/*.ts"
-npx repoprompt --exclude "tests/**"
+npx @jagathratchagan.m/repoprompt --output context.md
+npx @jagathratchagan.m/repoprompt --max-tokens 80000
+npx @jagathratchagan.m/repoprompt --include "src/**/*.ts"
+npx @jagathratchagan.m/repoprompt --exclude "tests/**"
 ```
 
 ## Build Locally
